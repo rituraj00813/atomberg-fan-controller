@@ -1,0 +1,63 @@
+# Atomberg Smart Fan Controller
+
+A web application to control Atomberg smart fans using their developer API.
+
+## Features
+
+- User authentication with API key and refresh token
+- Display all connected smart fans
+- Real-time fan status (online/offline)
+- Power on/off control
+- 6-speed level adjustment
+- Responsive design for all devices
+
+## How to Use
+
+1. Open `index.html` in any modern web browser
+2. Get your API credentials:
+   - Open Atomberg mobile app
+   - Go to Settings → Developer Options
+   - Copy your API Key and Refresh Token
+3. Enter credentials in the app and click Connect
+4. Control your fans!
+
+## Requirements
+
+- Active Atomberg account with smart fans
+- Developer mode enabled in Atomberg app
+- Modern web browser (Chrome, Firefox, Safari, Edge)
+
+## Setup
+
+No installation required! Just open the HTML file directly in your browser.
+
+## API Documentation
+
+This app uses the official Atomberg Developer API: https://developer.atomberg-iot.com/
+
+## Screenshots
+
+The app provides an intuitive interface with:
+
+- Clean authentication form
+- Grid layout of all your fans
+- Individual fan controls with visual feedback
+- Status indicators for device connectivity
+
+## Technical Stack
+
+- Pure HTML5
+- CSS3 with modern features (Grid, Flexbox, Gradients)
+- Vanilla JavaScript (ES6+)
+- Atomberg IoT API integration
+
+## Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+
+## License
+
+MIT License - Feel free to use and modify
